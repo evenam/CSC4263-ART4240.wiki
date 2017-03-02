@@ -1,4 +1,4 @@
-John “Everett” Moser: Team Lead + Programmer
+John “Everett” Moser: Team Lead + Programmer + Sound Design
 
 Daniel Mano: Programmer
 
