@@ -11,6 +11,12 @@ Super Midi Hero takes A E S T H E T I C inspiration from Shawn Wasabi's [Marble 
 ![](https://github.com/evenam/CSC4263-ART4240/blob/master/Art/UI/logo_2.1.png?raw=true)
 ![](https://github.com/evenam/CSC4263-ART4240/blob/master/Art/Concept/board_2.0.png?raw=true)
 
+### **Storyboards**
+![](https://github.com/evenam/CSC4263-ART4240/blob/master/Storyboard/2.1.png?raw=true)
+![](https://github.com/evenam/CSC4263-ART4240/blob/master/Storyboard/storyboard_2.2.png?raw=true)
+![](https://github.com/evenam/CSC4263-ART4240/blob/master/Storyboard/storyboard_2.3.png?raw=true)
+![](https://github.com/evenam/CSC4263-ART4240/blob/master/Storyboard/storyboard_2.4.png?raw=true)
+
 ### **Reference Images**
 ![](http://routenote.com/blog/wp-content/uploads/2016/02/K1600_Shawn-Wasabi-Marble-Soda-1024x574.jpg)
 ![](https://i.ytimg.com/vi/cU8HrO7XuiE/hqdefault.jpg)
