@@ -1,10 +1,16 @@
 Welcome to the Super Midi Hero wiki!
 
 ### Table of Contents
-#### Concept
+
 1. [Home](https://github.com/evenam/CSC4263-ART4240/wiki/Home)
-2. [Game Overview](https://github.com/evenam/CSC4263-ART4240/wiki/Game-Overview)
-3. [Graphics](https://github.com/evenam/CSC4263-ART4240/wiki/Graphics)
-4. [Audio](https://github.com/evenam/CSC4263-ART4240/wiki/Audio)
-5. [Technology](https://github.com/evenam/CSC4263-ART4240/wiki/Technology)
-6. [Team Members](https://github.com/evenam/CSC4263-ART4240/wiki/Team-Members)
+
+#### Concept
+
+1. [Game Overview](https://github.com/evenam/CSC4263-ART4240/wiki/Game-Overview)
+2. [Graphics](https://github.com/evenam/CSC4263-ART4240/wiki/Graphics)
+3. [Audio](https://github.com/evenam/CSC4263-ART4240/wiki/Audio)
+4. [Technology](https://github.com/evenam/CSC4263-ART4240/wiki/Technology)
+
+#### Misc
+
+1. [Team Members](https://github.com/evenam/CSC4263-ART4240/wiki/Team-Members)
