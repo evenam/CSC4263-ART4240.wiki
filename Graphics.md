@@ -1,6 +1,10 @@
 ### **Aesthetic**
 Super Midi Hero takes A E S T H E T I C inspiration from Shawn Wasabi's [Marble Soda](https://www.youtube.com/watch?v=qAeybdD5UoQ) as well as Vaporwave and EDM culture. Vaporwave is nostalgic of 90's web design, and often, it features non-Western characters and a hypnotic appearance.We are taking the clean and modern look of Shawn's Midi Fighter 64 and contrasting it with lo-fi animations. 
 
+### **File Types**
+2D Art | PNG
+3D Art | OBJ
+
 ### **Concept Art**
 ![](https://github.com/evenam/CSC4263-ART4240/blob/master/Art/UI/logo_2.1.png?raw=true)
 ![](https://github.com/evenam/CSC4263-ART4240/blob/master/Art/Concept/board_2.0.png?raw=true)
