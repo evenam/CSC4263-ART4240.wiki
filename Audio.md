@@ -6,7 +6,7 @@ The tracks will all be in the vaporwave style. Specifically, tracks will utilize
 
 The canonical example of the vaporwave subgenre is the album _Floral Shoppe_ by Macintosh Plus ([link] (https://www.youtube.com/watch?v=YcsYSJwewWk)). Its most-referenced track is _リサフランク420 / 現代のコンピュー_ ([link] (https://www.youtube.com/watch?v=cU8HrO7XuiE)). 
 
-Vaporwave is well complimented by other synth-pop subgenres like J-pop, so tracks adhering to the stylistic language of those genres may also be included for variety.
+Vaporwave is well complimented by other synth-pop subgenres like J-pop, so tracks adhering to the stylistic language of those genres may also be included for variety. One of our favorites that we might include as a test song is _Casin_ by glue70 ([link] (https://www.youtube.com/watch?v=3Z1h2VE0hzs))
 
 **File Types**
 
