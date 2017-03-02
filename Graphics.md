@@ -1,7 +1,7 @@
 ### **Aesthetic**
 Super Midi Hero takes A E S T H E T I C inspiration from Shawn Wasabi's [Marble Soda](https://www.youtube.com/watch?v=qAeybdD5UoQ) as well as Vaporwave and EDM culture. Vaporwave is nostalgic of 90's web design, and often, it features non-Western characters and a hypnotic appearance. We are taking the clean and modern look of Shawn's Midi Fighter 64 and contrasting it with lo-fi animations. 
 
-Super Midi Hero is a 2D game, but it will also have a 3D character dancing above the midi board. The buttons will light up and emit waves according to timing and types of presses the player will need to make.
+Super Midi Hero is a 2D game, but it will also have a 3D character dancing in time with the music. The buttons will light up and emit waves according to timing and types of presses the player will need to make. Above the midi fighter, a spectrogram will visualize the music's frequency. 
 
 ### **File Types**
 2D Art | PNG
