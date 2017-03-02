@@ -11,6 +11,14 @@ Welcome to the Super Midi Hero wiki!
 3. [Audio](https://github.com/evenam/CSC4263-ART4240/wiki/Audio)
 4. [Technology](https://github.com/evenam/CSC4263-ART4240/wiki/Technology)
 
+#### Design
+
+1. TODO: Design
+
+#### Implementation
+
+1. TODO: Implementation
+
 #### Misc
 
 1. [Team Members](https://github.com/evenam/CSC4263-ART4240/wiki/Team-Members)
