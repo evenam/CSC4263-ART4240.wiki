@@ -13,7 +13,23 @@ Welcome to the Super Midi Hero wiki!
 
 #### Design
 
-1. TODO: Design
+1. Menus
+	a. Main Menu
+	b. Song Select Menu
+	c. Difficulty Select Menu
+2. Gameplay
+	a. Countdown Phase
+	b. Play Phase
+		* Controller
+		* Midi Pads
+		* Dancer
+		* Audio Visuals
+	c. Score Screen
+	d. Pause Menu
+3. Other Scenes
+	a. Intro Screen
+	b. High Scores Screen
+	c. Credits Screen
 
 #### Implementation
 
