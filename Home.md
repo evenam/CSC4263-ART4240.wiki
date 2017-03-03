@@ -31,6 +31,11 @@ Welcome to the Super Midi Hero wiki!
 	* Intro Screen
 	* High Scores Screen
 	* Credits Screen
+4. Assets
+	* Graphics
+	* Sound Effects
+	* Music
+	* Game Data
 
 #### Implementation
 
@@ -51,6 +56,11 @@ Welcome to the Super Midi Hero wiki!
 	* Intro Screen
 	* High Scores Screen
 	* Credits Screen
+4. Assets
+	* Graphics
+	* Sound Effects
+	* Music
+	* Game Data
 
 #### Misc
 
