@@ -34,7 +34,23 @@ Welcome to the Super Midi Hero wiki!
 
 #### Implementation
 
-1. TODO: Implementation
+1. Menus
+	* Main Menu
+	* Song Select Menu
+	* Difficulty Select Menu
+2. Gameplay
+	* Countdown Phase
+	* Play Phase
+		* Controller
+		* Midi Pads
+		* Dancer
+		* Audio Visuals
+	* Score Screen
+	* Pause Menu
+3. Other Scenes
+	* Intro Screen
+	* High Scores Screen
+	* Credits Screen
 
 #### Misc
 
