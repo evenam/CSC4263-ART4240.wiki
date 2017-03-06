@@ -17,7 +17,7 @@ Welcome to the Super Midi Hero wiki!
 1. Menus
 	* [Main Menu](https://github.com/evenam/CSC4263-ART4240/wiki/Design:-Menus:-Main-Menu)
 	* [Song Select Menu](https://github.com/evenam/CSC4263-ART4240/wiki/Design:-Menus:-Song-Select-Menu)
-	* Difficulty Select Menu
+	* [Difficulty Select Menu](https://github.com/evenam/CSC4263-ART4240/wiki/Design:-Menus:-Difficulty-Select-Menu)
 2. Gameplay
 	* [Countdown Phase](https://github.com/evenam/CSC4263-ART4240/wiki/Design:-Gameplay:-Countdown-Phase)
 	* [Play Phase] (https://github.com/evenam/CSC4263-ART4240/wiki/Design:-Gameplay:-Play-Phase)
