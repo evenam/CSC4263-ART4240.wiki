@@ -1,5 +1,5 @@
 ### Original Storyboard Concept
-![](https://github.com/evenam/CSC4263-ART4240/blob/master/Storyboard/storyboard_2.3.png)
+![](https://github.com/evenam/CSC4263-ART4240/blob/master/Storyboard/storyboard_2.3_pauseScreenOnly.png)
 
 The pause menu will provide two options to the player: Resume or Quit.  There is no restart, so if the player wishes to start the song over from the beginning, they must Quit and go through song selection again.
 
