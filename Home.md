@@ -26,7 +26,7 @@ Welcome to the Super Midi Hero wiki!
 		* Dancer
 		* Audio Visuals
 	* Score Screen
-	* Pause Menu
+	* [Pause Menu](https://github.com/evenam/CSC4263-ART4240/wiki/Gameplay:-Pause-Menu)
 3. Other Scenes
 	* Intro Screen
 	* High Scores Screen
