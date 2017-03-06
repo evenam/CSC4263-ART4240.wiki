@@ -33,7 +33,6 @@ Welcome to the Super Midi Hero wiki!
 	* Credits Screen
 4. Assets
 	* Graphics
-	* Sound Effects
 	* Music
 	* Game Data
 
@@ -58,7 +57,6 @@ Welcome to the Super Midi Hero wiki!
 	* Credits Screen
 4. Assets
 	* Graphics
-	* Sound Effects
 	* Music
 	* Game Data
 
