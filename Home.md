@@ -34,7 +34,7 @@ Welcome to the Super Midi Hero wiki!
 4. Assets
 	* Graphics
 	* [Music](https://github.com/evenam/CSC4263-ART4240/wiki/Design:-Assets:-Music)
-	* Game Data
+	* [Game Data](https://github.com/evenam/CSC4263-ART4240/wiki/Design:-Assets:-Game-Data)
 
 #### Implementation
 
