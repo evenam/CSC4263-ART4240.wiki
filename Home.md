@@ -19,7 +19,7 @@ Welcome to the Super Midi Hero wiki!
 	* Song Select Menu
 	* Difficulty Select Menu
 2. Gameplay
-	* Countdown Phase
+	* [Countdown Phase](https://github.com/evenam/CSC4263-ART4240/wiki/Design:-Gameplay:-Countdown-Phase)
 	* Play Phase
 		* Controller
 		* Midi Pads
