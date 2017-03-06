@@ -14,7 +14,7 @@ Welcome to the Super Midi Hero wiki!
 #### Design
 
 
-1. Menus
+1. [Menus](https://github.com/evenam/CSC4263-ART4240/wiki/Design:-Menus)
 	* [Main Menu](https://github.com/evenam/CSC4263-ART4240/wiki/Design:-Menus:-Main-Menu)
 	* [Song Select Menu](https://github.com/evenam/CSC4263-ART4240/wiki/Design:-Menus:-Song-Select-Menu)
 	* [Difficulty Select Menu](https://github.com/evenam/CSC4263-ART4240/wiki/Design:-Menus:-Difficulty-Select-Menu)
