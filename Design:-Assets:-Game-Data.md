@@ -28,4 +28,8 @@ A song will be defined under a sequence of notes. Each note will have the follow
 * Fraction time
 * Offset milliseconds
 
-*NOTE*: The note check precision in the song should be the GCD of the fraction time for all notes. This could be calculated at runtime, but it would be more efficient to take up 4-8 bytes of data in a datafile instead. 
+*NOTE*: The note check precision in the song should be the GCD of the fraction time for all notes. This could be calculated at runtime, but it would be more efficient to take up 4 bytes of data in a datafile instead. 
+
+### Playing the Song
+
+To play a song, the midi files will be played. A bar timer will be started at the song BPM after offset milliseconds have elapsed. Once the bar count is started, the song will begin checking each note at the note check precision interval. If it determines from note data that the bar number and fraction time line up with the current bar and time elapsed in the song, it waits for the offset milliseconds in note data to trigger the note. Once the bar timer hits the number of bars in the song, the track will continue to play until trail milliseconds have elapsed.  
