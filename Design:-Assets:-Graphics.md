@@ -1,5 +1,5 @@
 ### Graphics
-Super Midi Hero relies on a lot of Vaporwave style visual elements. 
+Super Midi Hero relies on a Vaporwave style visual elements. The game will feature bright, pastel colors and pop culture references.
 
 ### Asset List 
 * Title Screen
