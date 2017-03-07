@@ -32,7 +32,7 @@ Welcome to the Super Midi Hero wiki!
 	* High Scores Screen
 	* Credits Screen
 4. Assets
-	* Graphics
+	* [Graphics](https://github.com/evenam/CSC4263-ART4240/wiki/Design:-Assets:-Graphics)
 	* [Music](https://github.com/evenam/CSC4263-ART4240/wiki/Design:-Assets:-Music)
 	* [Game Data](https://github.com/evenam/CSC4263-ART4240/wiki/Design:-Assets:-Game-Data)
 
