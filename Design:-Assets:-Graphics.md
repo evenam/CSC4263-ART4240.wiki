@@ -1,7 +1,7 @@
 ### Graphics
 Super Midi Hero relies on a lot of Vaporwave style visual elements. 
 
-The assets included are listed below: 
+### Asset List 
 * Title Screen
     * The title screen will also feature the Main Menu UI. 
     * The player can go to the Song Select screen, High Score screen, or Credits screen from here.
