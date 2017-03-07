@@ -10,4 +10,4 @@ The high score screen will display the top three high scores for all of the song
 
 ### Credits Screen
 ![](https://github.com/evenam/CSC4263-ART4240/blob/master/Storyboard/credits.png?raw=true)
-The credits will display all team members at Shady Tree and their roles. 
+The credits will display all team members at Shady Tree and their roles. Users will be able to scroll down if not all members can fit on the screen.
