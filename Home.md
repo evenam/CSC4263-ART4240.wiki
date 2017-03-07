@@ -38,6 +38,8 @@ Welcome to the Super Midi Hero wiki!
 
 #### Implementation
 
+Most of this will be fleshed out during prototyping. 
+
 1. Menus
 	* Main Menu
 	* Song Select Menu
