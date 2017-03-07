@@ -10,8 +10,8 @@ Selecting Play will take the player to the [Song Select Menu](https://github.com
 
 #### High Scores
 
-If the player wants to see the highest scores for each difficulty for every song, they can do so by selecting High Scores, which will bring the player to the [High Scores Screen].
+If the player wants to see the highest scores for each difficulty for every song, they can do so by selecting High Scores, which will bring the player to the [High Scores Screen](https://github.com/evenam/CSC4263-ART4240/wiki/Design:-Other-Screens).
 
 #### Credits
 
-The Credits option will bring the player to the [Credits Screen]. 
+The Credits option will bring the player to the [Credits Screen](https://github.com/evenam/CSC4263-ART4240/wiki/Design:-Other-Screens). 
