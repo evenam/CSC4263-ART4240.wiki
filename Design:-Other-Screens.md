@@ -1,9 +1,11 @@
 ### Intro Screen
 ![](https://github.com/evenam/CSC4263-ART4240/blob/master/Storyboard/intro.png?raw=true)
+
 The intro/title screen will feature cover art. It will also lead the player to the Song Select, High Score, Credits, and Quit buttons. 
 
 ### High Score Screen
 ![](https://github.com/evenam/CSC4263-ART4240/blob/master/Storyboard/high%20score.png?raw=true)
+
 The high score screen will display the top three high scores for all of the songs. Users will be able to scroll down to see them all.
 
 ### Credits Screen
