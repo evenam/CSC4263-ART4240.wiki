@@ -28,3 +28,4 @@
 * Tweak Pads and Indicators Further
 * Miss Sound Effect
 * More Elaborate Hit Animation 
+* Bring the Rest of this List into this Wiki
