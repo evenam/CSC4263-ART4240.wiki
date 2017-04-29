@@ -36,32 +36,7 @@ Welcome to the Super Midi Hero wiki!
 	* [Music](https://github.com/evenam/CSC4263-ART4240/wiki/Design:-Assets:-Music)
 	* [Game Data](https://github.com/evenam/CSC4263-ART4240/wiki/Design:-Assets:-Game-Data)
 
-#### Implementation
-
-Most of this will be fleshed out during prototyping. 
-
-1. Menus
-	* Main Menu
-	* Song Select Menu
-	* Difficulty Select Menu
-2. Gameplay
-	* Countdown Phase
-	* Play Phase
-		* Controller
-		* Midi Pads
-		* Dancer
-		* Audio Visuals
-	* Score Screen
-	* Pause Menu
-3. Other Scenes
-	* Intro Screen
-	* High Scores Screen
-	* Credits Screen
-4. Assets
-	* Graphics
-	* Music
-	* Game Data
-
 #### Misc
 
 1. [Team Members](https://github.com/evenam/CSC4263-ART4240/wiki/Team-Members)
+2. [Current Status](https://www.google.com)
