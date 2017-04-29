@@ -25,3 +25,6 @@
 * More Trash Duck Dancer Animations
 * Sample Display
 * Resume/Restart Options on the Pause Menu
+* Tweak Pads and Indicators Further
+* Miss Sound Effect
+* More Elaborate Hit Animation 
