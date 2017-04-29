@@ -20,7 +20,7 @@ Welcome to the Super Midi Hero wiki!
 	* [Difficulty Select Menu](https://github.com/evenam/CSC4263-ART4240/wiki/Design:-Menus:-Difficulty-Select-Menu)
 2. [Gameplay](https://github.com/evenam/CSC4263-ART4240/wiki/Design:-Gameplay)
 	* [Countdown Phase](https://github.com/evenam/CSC4263-ART4240/wiki/Design:-Gameplay:-Countdown-Phase)
-	* [Play Phase] (https://github.com/evenam/CSC4263-ART4240/wiki/Design:-Gameplay:-Play-Phase)
+	* [Play Phase](https://github.com/evenam/CSC4263-ART4240/wiki/Design:-Gameplay:-Play-Phase)
 		* [Midi Pads](https://github.com/evenam/CSC4263-ART4240/wiki/Design:-Gameplay:-Play-Phase#the-midi-pad)
 		* [UI Elements](https://github.com/evenam/CSC4263-ART4240/wiki/Design:-Gameplay:-Play-Phase#the-ui-elements)
 		* [Dancer](https://github.com/evenam/CSC4263-ART4240/wiki/Design:-Gameplay:-Play-Phase#the-dancer)
@@ -39,4 +39,4 @@ Welcome to the Super Midi Hero wiki!
 #### Misc
 
 1. [Team Members](https://github.com/evenam/CSC4263-ART4240/wiki/Team-Members)
-2. [Current Status](https://www.google.com)
+2. [Current Status](https://github.com/evenam/CSC4263-ART4240/wiki/Misc:-Current-Status)
